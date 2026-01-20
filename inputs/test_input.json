@@ -1,0 +1,39 @@
+{
+    "Encrypt":
+    {
+        "5":
+        {
+            "targetText": "SCREEN-DEPLOYED",
+            "encryptTable": "0",
+            "encryptKey": "HUGIN"
+        },
+        "6":
+        {
+            "targetText": "LEVATEIN",
+            "encryptTable": "1",
+            "encryptKey": "GO"
+        },
+        "7":
+        {
+            "targetText": "MAGNUS",
+            "encryptTable": "0",
+            "encryptKey": "PY"
+        },
+        "8":
+        {
+            "targetText": "OZYMANDIAS",
+            "encryptTable": "2",
+            "encryptKey": "MIGHT"
+        }
+    },
+    "Decrypt":
+    {
+        "6":
+        {
+            "title": "NEW-ERA",
+            "targetText": "AXGXFXGXFGGGAAFAVGVADGDADXAAFX",
+            "decryptTable":"1",
+            "decryptKey": "MUNIN"
+        }
+    }
+}

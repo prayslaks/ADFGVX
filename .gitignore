@@ -1,0 +1,19 @@
+# 가상환경
+/.venv
+
+# 출력 폴더
+/output
+/outputs
+
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller
+*.exe
+*.spec
+/build
+/dist
+
+# AI 에이전트
+/.claude
